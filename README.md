@@ -1,6 +1,19 @@
 # saydo
 
-Plain English and typos in, real commands out. Offline, deterministic, Python 3.8+ standard library only.
+![Saydo](assets/saydo-banner.jpg)
+
+Turn human chat into Linux commands. You type in a normal terminal, and saydo
+converts it into a command. It's just a simple Python script that runs common
+commands.
+
+Talk to it — wherever it doesn't understand you, leave a comment and it'll be
+added. Don't write long sentences; use the fewest, simplest words. It doesn't
+care about upper/lower case or spelling — whatever you write, it figures it
+out. Even with a typo or an imprecise filename, it still recognizes what you
+mean and enters the correct command.
+
+Plain English and typos in, real commands out. Offline, deterministic,
+Python 3.8+ standard library only.
 
 ## Install
     install -Dm755 saydo.pyz ~/.local/bin/saydo
